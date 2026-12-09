@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Pavba",
+        "roll_no": 101,
+        "age": 21,
+        "course": "Python"
+    },
+    {
+        "name": "Lina",
+        "roll_no": 102,
+        "age": 20,
+        "course": "Python Programming"
+    }
+]
